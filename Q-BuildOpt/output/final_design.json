@@ -1,0 +1,510 @@
+{
+    "building_id": "OPT_BLDG_001",
+    "site": {
+        "width": 20.0,
+        "length": 20.0,
+        "area": 400.0,
+        "boundary": [
+            [
+                0.0,
+                0.0
+            ],
+            [
+                20.0,
+                0.0
+            ],
+            [
+                20.0,
+                20.0
+            ],
+            [
+                0.0,
+                20.0
+            ]
+        ]
+    },
+    "floors": 1,
+    "rooms": [
+        {
+            "id": "R_0",
+            "type": "bathroom",
+            "floor": 0,
+            "x": 12.0,
+            "y": 16.0,
+            "z": 0.0,
+            "width": 2.5,
+            "length": 2.5,
+            "height": 2.8,
+            "area": 6.25,
+            "rotation": 0.0
+        },
+        {
+            "id": "R_1",
+            "type": "bedroom",
+            "floor": 0,
+            "x": 8.0,
+            "y": 16.0,
+            "z": 0.0,
+            "width": 4.0,
+            "length": 4.0,
+            "height": 2.8,
+            "area": 16.0,
+            "rotation": 0.0
+        },
+        {
+            "id": "R_2",
+            "type": "bedroom",
+            "floor": 0,
+            "x": 10.0,
+            "y": 12.0,
+            "z": 0.0,
+            "width": 4.0,
+            "length": 4.0,
+            "height": 2.8,
+            "area": 16.0,
+            "rotation": 0.0
+        },
+        {
+            "id": "R_3",
+            "type": "garden",
+            "floor": 0,
+            "x": 12.0,
+            "y": 0.0,
+            "z": 0.0,
+            "width": 8.0,
+            "length": 5.0,
+            "height": 2.8,
+            "area": 40.0,
+            "rotation": 90.0
+        },
+        {
+            "id": "R_4",
+            "type": "kitchen",
+            "floor": 0,
+            "x": 2.0,
+            "y": 16.0,
+            "z": 0.0,
+            "width": 3.5,
+            "length": 3.5,
+            "height": 2.8,
+            "area": 12.25,
+            "rotation": 0.0
+        },
+        {
+            "id": "R_5",
+            "type": "living_room",
+            "floor": 0,
+            "x": 8.0,
+            "y": 6.0,
+            "z": 0.0,
+            "width": 6.0,
+            "length": 6.0,
+            "height": 2.8,
+            "area": 36.0,
+            "rotation": 0.0
+        },
+        {
+            "id": "R_6",
+            "type": "parking",
+            "floor": 0,
+            "x": 0.0,
+            "y": 4.0,
+            "z": 0.0,
+            "width": 6.0,
+            "length": 3.0,
+            "height": 2.8,
+            "area": 18.0,
+            "rotation": 90.0
+        }
+    ],
+    "walls": [
+        {
+            "id": "OPT_BLDG_001_W0",
+            "wall_type": "internal",
+            "x1": 12.0,
+            "y1": 16.0,
+            "z1": 0.0,
+            "x2": 14.5,
+            "y2": 16.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 2.5
+        },
+        {
+            "id": "OPT_BLDG_001_W1",
+            "wall_type": "internal",
+            "x1": 14.5,
+            "y1": 16.0,
+            "z1": 0.0,
+            "x2": 14.5,
+            "y2": 18.5,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 2.5
+        },
+        {
+            "id": "OPT_BLDG_001_W2",
+            "wall_type": "internal",
+            "x1": 14.5,
+            "y1": 18.5,
+            "z1": 0.0,
+            "x2": 12.0,
+            "y2": 18.5,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 2.5
+        },
+        {
+            "id": "OPT_BLDG_001_W3",
+            "wall_type": "internal",
+            "x1": 12.0,
+            "y1": 18.5,
+            "z1": 0.0,
+            "x2": 12.0,
+            "y2": 16.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 2.5
+        },
+        {
+            "id": "OPT_BLDG_001_W4",
+            "wall_type": "internal",
+            "x1": 8.0,
+            "y1": 16.0,
+            "z1": 0.0,
+            "x2": 12.0,
+            "y2": 16.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 4.0
+        },
+        {
+            "id": "OPT_BLDG_001_W5",
+            "wall_type": "internal",
+            "x1": 12.0,
+            "y1": 16.0,
+            "z1": 0.0,
+            "x2": 12.0,
+            "y2": 20.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 4.0
+        },
+        {
+            "id": "OPT_BLDG_001_W6",
+            "wall_type": "external",
+            "x1": 12.0,
+            "y1": 20.0,
+            "z1": 0.0,
+            "x2": 8.0,
+            "y2": 20.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 4.0
+        },
+        {
+            "id": "OPT_BLDG_001_W7",
+            "wall_type": "internal",
+            "x1": 8.0,
+            "y1": 20.0,
+            "z1": 0.0,
+            "x2": 8.0,
+            "y2": 16.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 4.0
+        },
+        {
+            "id": "OPT_BLDG_001_W8",
+            "wall_type": "internal",
+            "x1": 10.0,
+            "y1": 12.0,
+            "z1": 0.0,
+            "x2": 14.0,
+            "y2": 12.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 4.0
+        },
+        {
+            "id": "OPT_BLDG_001_W9",
+            "wall_type": "internal",
+            "x1": 14.0,
+            "y1": 12.0,
+            "z1": 0.0,
+            "x2": 14.0,
+            "y2": 16.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 4.0
+        },
+        {
+            "id": "OPT_BLDG_001_W10",
+            "wall_type": "internal",
+            "x1": 14.0,
+            "y1": 16.0,
+            "z1": 0.0,
+            "x2": 10.0,
+            "y2": 16.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 4.0
+        },
+        {
+            "id": "OPT_BLDG_001_W11",
+            "wall_type": "internal",
+            "x1": 10.0,
+            "y1": 16.0,
+            "z1": 0.0,
+            "x2": 10.0,
+            "y2": 12.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 4.0
+        },
+        {
+            "id": "OPT_BLDG_001_W12",
+            "wall_type": "external",
+            "x1": 12.0,
+            "y1": 0.0,
+            "z1": 0.0,
+            "x2": 20.0,
+            "y2": 0.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 8.0
+        },
+        {
+            "id": "OPT_BLDG_001_W13",
+            "wall_type": "external",
+            "x1": 20.0,
+            "y1": 0.0,
+            "z1": 0.0,
+            "x2": 20.0,
+            "y2": 5.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 5.0
+        },
+        {
+            "id": "OPT_BLDG_001_W14",
+            "wall_type": "internal",
+            "x1": 20.0,
+            "y1": 5.0,
+            "z1": 0.0,
+            "x2": 12.0,
+            "y2": 5.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 8.0
+        },
+        {
+            "id": "OPT_BLDG_001_W15",
+            "wall_type": "internal",
+            "x1": 12.0,
+            "y1": 5.0,
+            "z1": 0.0,
+            "x2": 12.0,
+            "y2": 0.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 5.0
+        },
+        {
+            "id": "OPT_BLDG_001_W16",
+            "wall_type": "internal",
+            "x1": 2.0,
+            "y1": 16.0,
+            "z1": 0.0,
+            "x2": 5.5,
+            "y2": 16.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 3.5
+        },
+        {
+            "id": "OPT_BLDG_001_W17",
+            "wall_type": "internal",
+            "x1": 5.5,
+            "y1": 16.0,
+            "z1": 0.0,
+            "x2": 5.5,
+            "y2": 19.5,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 3.5
+        },
+        {
+            "id": "OPT_BLDG_001_W18",
+            "wall_type": "internal",
+            "x1": 5.5,
+            "y1": 19.5,
+            "z1": 0.0,
+            "x2": 2.0,
+            "y2": 19.5,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 3.5
+        },
+        {
+            "id": "OPT_BLDG_001_W19",
+            "wall_type": "internal",
+            "x1": 2.0,
+            "y1": 19.5,
+            "z1": 0.0,
+            "x2": 2.0,
+            "y2": 16.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 3.5
+        },
+        {
+            "id": "OPT_BLDG_001_W20",
+            "wall_type": "internal",
+            "x1": 8.0,
+            "y1": 6.0,
+            "z1": 0.0,
+            "x2": 14.0,
+            "y2": 6.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 6.0
+        },
+        {
+            "id": "OPT_BLDG_001_W21",
+            "wall_type": "internal",
+            "x1": 14.0,
+            "y1": 6.0,
+            "z1": 0.0,
+            "x2": 14.0,
+            "y2": 12.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 6.0
+        },
+        {
+            "id": "OPT_BLDG_001_W22",
+            "wall_type": "internal",
+            "x1": 14.0,
+            "y1": 12.0,
+            "z1": 0.0,
+            "x2": 8.0,
+            "y2": 12.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 6.0
+        },
+        {
+            "id": "OPT_BLDG_001_W23",
+            "wall_type": "internal",
+            "x1": 8.0,
+            "y1": 12.0,
+            "z1": 0.0,
+            "x2": 8.0,
+            "y2": 6.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 6.0
+        },
+        {
+            "id": "OPT_BLDG_001_W24",
+            "wall_type": "internal",
+            "x1": 0.0,
+            "y1": 4.0,
+            "z1": 0.0,
+            "x2": 6.0,
+            "y2": 4.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 6.0
+        },
+        {
+            "id": "OPT_BLDG_001_W25",
+            "wall_type": "internal",
+            "x1": 6.0,
+            "y1": 4.0,
+            "z1": 0.0,
+            "x2": 6.0,
+            "y2": 7.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 3.0
+        },
+        {
+            "id": "OPT_BLDG_001_W26",
+            "wall_type": "internal",
+            "x1": 6.0,
+            "y1": 7.0,
+            "z1": 0.0,
+            "x2": 0.0,
+            "y2": 7.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 6.0
+        },
+        {
+            "id": "OPT_BLDG_001_W27",
+            "wall_type": "external",
+            "x1": 0.0,
+            "y1": 7.0,
+            "z1": 0.0,
+            "x2": 0.0,
+            "y2": 4.0,
+            "z2": 0.0,
+            "height": 2.8,
+            "length": 3.0
+        }
+    ],
+    "openings": [
+        {
+            "id": "OPT_BLDG_001_O0",
+            "type": "door",
+            "parent_wall_id": "OPT_BLDG_001_W0",
+            "x": 13.25,
+            "y": 16.0,
+            "z": 1.0,
+            "width": 0.9,
+            "height": 2.0
+        },
+        {
+            "id": "OPT_BLDG_001_O1",
+            "type": "door",
+            "parent_wall_id": "OPT_BLDG_001_W4",
+            "x": 10.0,
+            "y": 16.0,
+            "z": 1.0,
+            "width": 0.9,
+            "height": 2.0
+        },
+        {
+            "id": "OPT_BLDG_001_O2",
+            "type": "door",
+            "parent_wall_id": "OPT_BLDG_001_W8",
+            "x": 12.0,
+            "y": 12.0,
+            "z": 1.0,
+            "width": 0.9,
+            "height": 2.0
+        },
+        {
+            "id": "OPT_BLDG_001_O3",
+            "type": "door",
+            "parent_wall_id": "OPT_BLDG_001_W16",
+            "x": 3.75,
+            "y": 16.0,
+            "z": 1.0,
+            "width": 0.9,
+            "height": 2.0
+        },
+        {
+            "id": "OPT_BLDG_001_O4",
+            "type": "door",
+            "parent_wall_id": "OPT_BLDG_001_W20",
+            "x": 11.0,
+            "y": 6.0,
+            "z": 1.0,
+            "width": 0.9,
+            "height": 2.0
+        }
+    ]
+}

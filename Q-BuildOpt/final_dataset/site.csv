@@ -1,0 +1,4 @@
+site_id,site_name,dataset_source,site_area,boundary_type,site_width,site_length
+S3D_130093895_SITE,Structured3D Scene 130093895,Structured3D,154.9466,polygonal,,
+S3D_193642019_SITE,Structured3D Scene 193642019,Structured3D,160.7625,polygonal,,
+S3D_193652041_SITE,Structured3D Scene 193652041,Structured3D,155.9745,polygonal,,

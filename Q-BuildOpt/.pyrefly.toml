@@ -1,0 +1,22 @@
+# Pyrefly configuration for Q-BuildOpt
+# Prevents pyrefly from analyzing IDE-generated virtual in-memory scratch buffers
+
+[project]
+include = [
+    "model/**/*.py",
+    "geometry/**/*.py",
+    "evaluation/**/*.py",
+    "*.py",
+]
+exclude = [
+    "**/__pycache__/**",
+    "**/output/**",
+    "**/final_dataset/**",
+    "**/__pyrefly_virtual__/**",
+]
+
+[errors]
+# Suppress third-party library not found errors (dimod, dwave-samplers)
+# These packages are installed but in a non-default site-packages path
+error-codes.missing-module-source = false
+error-codes.import-cycle = false

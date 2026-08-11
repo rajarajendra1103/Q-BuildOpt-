@@ -1,0 +1,4 @@
+building_id,room_overlap_count,boundary_violation,minimum_area_violation,staircase_violation,connectivity_violation,parking_violation,circulation_score,space_utilization,open_space_ratio,hard_constraint_pass,design_score
+S3D_130093895,0,False,1,0,0,0,,,,False,
+S3D_193642019,0,False,0,0,0,0,,,,True,
+S3D_193652041,0,False,0,0,0,0,,,,True,

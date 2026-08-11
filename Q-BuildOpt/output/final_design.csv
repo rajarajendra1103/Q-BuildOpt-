@@ -1,0 +1,8 @@
+component_id,building_id,floor_id,component_type,room_type,x,y,z,width,length,height,area,rotation
+R_0,OPT_BLDG_001,OPT_BLDG_001_FL0,bathroom,bathroom,12.0,16.0,0.0,2.5,2.5,2.8,6.25,0.0
+R_1,OPT_BLDG_001,OPT_BLDG_001_FL0,bedroom,bedroom,8.0,16.0,0.0,4.0,4.0,2.8,16.0,0.0
+R_2,OPT_BLDG_001,OPT_BLDG_001_FL0,bedroom,bedroom,10.0,12.0,0.0,4.0,4.0,2.8,16.0,0.0
+R_3,OPT_BLDG_001,OPT_BLDG_001_FL0,garden,garden,12.0,0.0,0.0,8.0,5.0,2.8,40.0,90.0
+R_4,OPT_BLDG_001,OPT_BLDG_001_FL0,kitchen,kitchen,2.0,16.0,0.0,3.5,3.5,2.8,12.25,0.0
+R_5,OPT_BLDG_001,OPT_BLDG_001_FL0,living_room,living_room,8.0,6.0,0.0,6.0,6.0,2.8,36.0,0.0
+R_6,OPT_BLDG_001,OPT_BLDG_001_FL0,parking,parking,0.0,4.0,0.0,6.0,3.0,2.8,18.0,90.0

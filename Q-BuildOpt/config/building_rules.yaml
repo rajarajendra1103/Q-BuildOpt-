@@ -1,0 +1,62 @@
+default_room_dimensions:
+  balcony:
+    length: 2.11
+    min_area: 2.87
+    width: 3.3
+  bathroom:
+    length: 2.56
+    min_area: 4.41
+    width: 2.29
+  bedroom:
+    length: 5.04
+    min_area: 8.47
+    width: 4.63
+  garden:
+    length: 8.0
+    min_area: 30.0
+    width: 5.0
+  kitchen:
+    length: 3.1
+    min_area: 4.8
+    width: 2.48
+  living_room:
+    length: 9.78
+    min_area: 44.47
+    width: 9.42
+  master_bedroom:
+    length: 5.0
+    min_area: 20.0
+    width: 5.0
+  parking:
+    length: 6.0
+    min_area: 18.0
+    width: 3.0
+  pool:
+    length: 8.0
+    min_area: 32.0
+    width: 4.0
+  staircase:
+    length: 4.0
+    min_area: 12.0
+    width: 3.0
+  study:
+    length: 3.85
+    min_area: 11.22
+    width: 3.39
+grid:
+  default_cell_size: 1.0
+  max_grid_x: 60
+  max_grid_y: 60
+weights:
+  boundary_penalty: 10000.0
+  count_penalty: 10000.0
+  gate_penalty: 10000.0
+  hard_penalty: 10000.0
+  overlap_penalty: 10000.0
+  parking_penalty: 10000.0
+  soft_weights:
+    adjacency_reward: 50.0
+    aspect_ratio_penalty: 20.0
+    centralization_reward: 25.0
+    circulation_penalty: 30.0
+  staircase_penalty: 10000.0

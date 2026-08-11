@@ -1,0 +1,15 @@
+{
+    "valid": true,
+    "missing_rooms": 0,
+    "duplicate_rooms": 0,
+    "room_overlap": 0,
+    "boundary_violation": 0,
+    "staircase_violation": 0,
+    "parking_violation": 0,
+    "total_active_rooms": 7,
+    "hard_constraint_pass": true,
+    "space_utilization": 0.3613,
+    "design_score": 1.3,
+    "solver_label": "Simulated Annealing",
+    "quantum_execution": false
+}

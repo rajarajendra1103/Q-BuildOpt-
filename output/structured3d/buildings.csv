@@ -1,0 +1,4 @@
+building_id,site_id,building_name,dataset_source,total_floors,total_area
+S3D_130093895,S3D_130093895_SITE,Building 130093895,Structured3D,1,128.3236
+S3D_193642019,S3D_193642019_SITE,Building 193642019,Structured3D,1,148.2326
+S3D_193652041,S3D_193652041_SITE,Building 193652041,Structured3D,1,134.0041
